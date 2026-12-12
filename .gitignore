@@ -1,0 +1,8 @@
+.gradle/
+build/
+*.log
+.idea/
+*.iml
+
+.kotlin/
+.claude/
